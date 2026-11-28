@@ -14,7 +14,7 @@ class Game(models.Model):
 
     class Meta:
         verbose_name = "Гра"
-        verbose_name_plural = "Гри"
+        verbose_name_plural = "Ігри"
 
     def __str__(self):
         return f"Game #{self.pk} for {self.user.username}"
